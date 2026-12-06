@@ -1,0 +1,15 @@
+dev
+test
+stg
+tst
+staging
+stage
+prod
+admin
+prd
+development
+wordpress
+account
+demo
+internal
+jenkins
