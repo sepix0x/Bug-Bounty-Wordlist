@@ -4,14 +4,13 @@ A curated collection of wordlists for web content discovery and DNS brute-forcin
 
 ## Structure
 
-```
 .
 ├── web/                    # Web fuzzing / content discovery
 │   ├── aspx.txt
 │   ├── camellists.txt
 │   ├── dates.txt
 │   ├── fastparams.txt
-│   ├── juicy.txt
+│   ├── juicy.txt           # This is one of best wordists for web fuzzing that you can use.
 │   ├── mustfuzz.txt
 │   ├── mustfuzz1-5.txt
 │   ├── params.txt
@@ -30,23 +29,7 @@ A curated collection of wordlists for web content discovery and DNS brute-forcin
 ├── useragents.txt
 ├── ports.txt
 └── small*.txt
-```
-
-## Usage
-
-```bash
-# Web content discovery (ffuf)
-ffuf -u https://target.com/FUZZ -w web/mustfuzz.txt -mc 200,204,301,302,403
-
-# DNS brute-force (dnsx / shuffledns)
-dnsx -d target.com -w "dns brute-force/fastdns1.txt" -resp
-
-# Parameter fuzzing
-ffuf -u 'https://target.com/endpoint?FUZZ=test' -w web/params.txt -mc all -fs 0
-```
-
-Speed tiers in `dns brute-force/`: `fastdns` → `semifastdns` → `oneto`/`slow`/`ultrafastdns`, pick based on resolver capacity and target rate limits.
 
 ## Disclaimer
 
-For **authorized security testing only**. Only use these lists against systems you have explicit permission to test. The author is not responsible for misuse.
+For **authorized security testing only**. Only use these lists against systems you have explicit permission to test. I am not responsible for misuse.
