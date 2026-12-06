@@ -4,13 +4,14 @@ A curated collection of wordlists for web content discovery and DNS brute-forcin
 
 ## Structure
 
+```
 .
 ├── web/                    # Web fuzzing / content discovery
 │   ├── aspx.txt
 │   ├── camellists.txt
 │   ├── dates.txt
 │   ├── fastparams.txt
-│   ├── juicy.txt           # This is one of best wordists for web fuzzing that you can use.
+│   ├── juicy.txt           # One of the best wordlists for web fuzzing.
 │   ├── mustfuzz.txt
 │   ├── mustfuzz1-5.txt
 │   ├── params.txt
@@ -29,6 +30,7 @@ A curated collection of wordlists for web content discovery and DNS brute-forcin
 ├── useragents.txt
 ├── ports.txt
 └── small*.txt
+```
 
 ## Disclaimer
 
