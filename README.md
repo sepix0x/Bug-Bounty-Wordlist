@@ -11,7 +11,7 @@ A curated collection of wordlists for web content discovery and DNS brute-forcin
 │   ├── camellists.txt
 │   ├── dates.txt
 │   ├── fastparams.txt
-│   ├── juicy.txt           # One of the best wordlists for web fuzzing.
+│   ├── juicy.txt           # One of the best wordlists for web fuzzing
 │   ├── mustfuzz.txt
 │   ├── mustfuzz1-5.txt
 │   ├── params.txt
